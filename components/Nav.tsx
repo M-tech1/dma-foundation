@@ -42,7 +42,7 @@ export default function Nav() {
             ))}
           </ul>
           <div className="nav-actions">
-            <a className="btn btn-gold" href="/#book">Book an assessment <BtnArrow /></a>
+            <a className="btn btn-gold" href="/rehab">Visit our rehab <BtnArrow /></a>
             <button className="burger" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} onClick={() => setOpen((o) => !o)}>
               {open ? <Close size={20} /> : <Menu size={20} />}
             </button>
@@ -68,7 +68,7 @@ export default function Nav() {
               </motion.a>
             ))}
             <motion.div className="m-actions" initial={{ opacity: 0, y: 26 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5, duration: 0.7, ease: EASE }}>
-              <a className="btn btn-gold" href="/#book" onClick={() => setOpen(false)}>Book an assessment <BtnArrow /></a>
+              <a className="btn btn-gold" href="/rehab" onClick={() => setOpen(false)}>Visit our rehab <BtnArrow /></a>
               <a className="btn btn-wa" href={contact.whatsapp} target="_blank" rel="noopener noreferrer"><WhatsApp size={20} /> Chat on WhatsApp</a>
             </motion.div>
           </motion.nav>
