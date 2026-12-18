@@ -62,7 +62,7 @@ export default function Hero() {
           </motion.p>
           <motion.div className="hero-actions" {...up(0.75)}>
             <a className="btn btn-gold" href="#book">
-              Book an assessment <BtnArrow />
+              Book and assessment <BtnArrow />
             </a>
             <a className="btn btn-ghost" href="#families">
               Get help for a loved one
